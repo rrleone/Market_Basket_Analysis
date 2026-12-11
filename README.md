@@ -34,6 +34,8 @@ O trabalho percorre etapas de exploração, preparação das transações, aplic
 
 Dados → Exploração → Cestas de Compra → Apriori → Regras de Associação → Insights
 
+> Os projetos utilizam dados públicos ou fictícios, adotados para fins de demonstração. Os números apresentados refletem essas bases e não representam resultados de nenhuma empresa em que atuei.
+
 ---
 
 ## Problema de negócio
@@ -225,9 +227,12 @@ As regras de associação não devem ser utilizadas isoladamente. Uma aplicaçã
 ## Estrutura do projeto
 
 ```text
-Market-Basket-Analysis/
+Market_Basket_Analysis/
 │
 ├── README.md
+├── exportacoes/
+│   └── capa.png
+│
 ├── notebooks/
 │   └── MBA.ipynb
 │
@@ -277,9 +282,14 @@ Portanto, esta documentação **não afirma que os resultados foram reexecutados
 ## Autor
 
 **Renato Leone**  
-Analista de Dados | Business Intelligence
+Analista de Dados e BI · IA aplicada a dados
 
 Projeto desenvolvido para demonstrar a aplicação prática de técnicas de **Análise de Dados, comportamento de compra e Market Basket Analysis com Python**.
+
+- **Portfólio:** [renatoleone.com.br](https://www.renatoleone.com.br) · [galeria deste projeto](https://www.renatoleone.com.br/market-basket-analysis-galeria)
+- **LinkedIn:** [linkedin.com/in/rrleone](https://www.linkedin.com/in/rrleone)
+- **GitHub:** [github.com/rrleone](https://github.com/rrleone)
+- **E-mail:** [rleone@renatoleone.com.br](mailto:rleone@renatoleone.com.br)
 
 ---
 
@@ -289,6 +299,6 @@ Projeto desenvolvido para demonstrar a aplicação prática de técnicas de **An
 
 Dados · Padrões de Compra · Associação · Insights
 
-**RENATO LEONE | DATA ANALYTICS & BUSINESS INTELLIGENCE**
+**RENATO LEONE | ANALISTA DE DADOS E BI · IA APLICADA A DADOS**
 
 </div>
